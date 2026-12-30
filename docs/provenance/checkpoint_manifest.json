@@ -1,0 +1,26 @@
+[
+  {
+    "model": "YOLO11n",
+    "relative_path": "results/YOLO11n_Gun_Experiment_01/weights/best.pt",
+    "evaluation_sha256": "2a9c31372d517e9cf2d1225de227813347fdfc271b8db2b82b40e87a8cf9b11d",
+    "bytes_in_uploaded_inventory": 5475098,
+    "modified_utc_in_uploaded_inventory": "2026-12-10T10:48:12.099329+00:00",
+    "checkpoint_bytes_available": false
+  },
+  {
+    "model": "FasterRCNN",
+    "relative_path": "results/FasterRCNN_Gun_Experiment_02/last.pth",
+    "evaluation_sha256": "d06f6122bed6f175c079fb10346a3e3c9702e23d5c3490e997574c0c827970c4",
+    "bytes_in_uploaded_inventory": 76006049,
+    "modified_utc_in_uploaded_inventory": "2026-12-10T11:39:38.228564+00:00",
+    "checkpoint_bytes_available": false
+  },
+  {
+    "model": "SSDLite320",
+    "relative_path": "results/SSDLite_Gun_Experiment_03/last.pth",
+    "evaluation_sha256": "3a44cd7b0352825c9178a86f33e57976a7e9c9ef9dbf4c2945f8c05bd5490370",
+    "bytes_in_uploaded_inventory": 9111201,
+    "modified_utc_in_uploaded_inventory": "2026-12-10T12:15:39.247714+00:00",
+    "checkpoint_bytes_available": false
+  }
+]

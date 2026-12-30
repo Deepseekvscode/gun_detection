@@ -1,0 +1,337 @@
+{
+  "source_bundle": "Gun_Detection_GitHub_Review_e51529ba.zip",
+  "source_sha256": "6158420468d0043f116a0b8943687fc5a2f63a597ff6eaccef589a457f5955a5",
+  "files": [
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/FasterRCNN_metrics.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/FasterRCNN_metrics.json",
+      "sha256": "fd577f98b72795ec0be64a7c24f665317bfadcb1f49d2e9a8652d464c93bf33b",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/FasterRCNN_predictions.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/FasterRCNN_predictions.json",
+      "sha256": "c57099d7487a57267bd956d4de856de8b9ccbc174ec18ce4c5dd92fdb878b4e1",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/SSDLite320_metrics.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/SSDLite320_metrics.json",
+      "sha256": "4a366189c24cf5a92d92dc707f06f40f1c2315cc401c766e44af1fc0375188fa",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/SSDLite320_predictions.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/SSDLite320_predictions.json.gz",
+      "sha256": "29e3737414af1a1736a8912606fa73071c7a6adee9319a07e202a447678e4763",
+      "status": "losslessly compressed; decoded bytes match source",
+      "source_sha256": "85b219adf6066b81d31fa00ffd2d8aa1e1955818779471e853c64d9339647b9e"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_metrics.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_metrics.json",
+      "sha256": "090e4817ffb1477c57f22cdb1d047ec87f1de81a6d9e5704d19a0c81e701083a",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_native/predictions.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_native/predictions.json.gz",
+      "sha256": "807259ab1bc68cebd490e3bb8026425f80b5896ffaa6da6c14d563e6e47cbdde",
+      "status": "losslessly compressed; decoded bytes match source",
+      "source_sha256": "3799e4baeccbc8ff11bafad3452318ed26578af73b52b753da7c5b0cdcbc0b74"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_predictions.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_predictions.json.gz",
+      "sha256": "1ee50592972f6c1f2be6dbf62e5c94be4793eb105b8fade6aac07e28bcba19af",
+      "status": "losslessly compressed; decoded bytes match source",
+      "source_sha256": "57b677570372c290f7214255ee68b12c92108d086f71d153b4ccbd4657cc17ea"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/all_metrics.csv",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/all_metrics.csv",
+      "sha256": "78e261e928c573962864e74c495ff64d228101aaf1ae5da625a4022b8c562e15",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/all_metrics.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/all_metrics.json",
+      "sha256": "bb4fd9567043897006f873c95d4086ef7db64bf4f88f737f87104562f920d7d9",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/ground_truth.json",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/ground_truth.json",
+      "sha256": "c607087ee27ceae33f92628e98864b0f3f3f5244e1ef493297410c74528f74da",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Standard_Test_20261216_110516/test_dataset.yaml",
+      "repository_path": "results/COCO_Standard_Test_20261216_110516/test_dataset.yaml",
+      "sha256": "99bf2a560e3a834ed9417958a2d4fed756546f41e95e798671b8247374ca8e1b",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Validation_20261216_105139/FasterRCNN_ground_truth.json",
+      "repository_path": "results/COCO_Validation_20261216_105139/FasterRCNN_ground_truth.json",
+      "sha256": "eda3096239f8102fc6967fd794340034a5f4aae080508cd43ba780fb220f0d77",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Validation_20261216_105139/FasterRCNN_metrics.json",
+      "repository_path": "results/COCO_Validation_20261216_105139/FasterRCNN_metrics.json",
+      "sha256": "0000e94973737e878e8675fc5d4e6b5886253ce5f9346acf8f7e7c4d0277c9e6",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Validation_20261216_105139/FasterRCNN_predictions.json",
+      "repository_path": "results/COCO_Validation_20261216_105139/FasterRCNN_predictions.json",
+      "sha256": "42ebbe5380bce1c098eb07190607dfe4bb2c1a3987d95b645a867c26d6b5fa10",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Validation_20261216_105139/SSDLite320_ground_truth.json",
+      "repository_path": "results/COCO_Validation_20261216_105139/SSDLite320_ground_truth.json",
+      "sha256": "0d98ec730a66097cda1b3466140b9c45280e562068d3d24a0bc8011bdff3a001",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Validation_20261216_105139/SSDLite320_metrics.json",
+      "repository_path": "results/COCO_Validation_20261216_105139/SSDLite320_metrics.json",
+      "sha256": "324aa553b1464188601b3737a8145b65c1f8765687007db51f132700cab0d41f",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/COCO_Validation_20261216_105139/SSDLite320_predictions.json",
+      "repository_path": "results/COCO_Validation_20261216_105139/SSDLite320_predictions.json.gz",
+      "sha256": "f3dda966a929162fa3e5295477885c8ec1ace2355b479fbbc3bb1097fc5e73e3",
+      "status": "losslessly compressed; decoded bytes match source",
+      "source_sha256": "cf02b467cdaf2959e3bbc4389054c28f8724c591853d1d0af1db15735c79f178"
+    },
+    {
+      "source_relative_path": "results/COCO_YOLO_Validation_20261216_105647/YOLO11n_metrics.json",
+      "repository_path": "results/COCO_YOLO_Validation_20261216_105647/YOLO11n_metrics.json",
+      "sha256": "182c2e42545f03a92be4f6352396f4502366c60d166202ebc5da307fcf054131",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/FasterRCNN_Gun_Experiment_02/FasterRCNN_Gun_Experiment_02_results.csv",
+      "repository_path": "results/FasterRCNN_Gun_Experiment_02/FasterRCNN_Gun_Experiment_02_results.csv",
+      "sha256": "e91a5232831c31308469d2c57863997485b21fd3ab6c8cf8523b9d08a3cfcf11",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/SSDLite_Gun_Experiment_03/SSDLite_Gun_Experiment_03_results.csv",
+      "repository_path": "results/SSDLite_Gun_Experiment_03/SSDLite_Gun_Experiment_03_results.csv",
+      "sha256": "ddc504bcdf68615c8f721a9ce082091ad6d540b69a583a9b6336b3eab05ae296",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/BoxF1_curve.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/BoxF1_curve.png",
+      "sha256": "be0386a28086399f1f866d5e4392528d5986b654b647350f0491d5e03da6ea95",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/BoxPR_curve.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/BoxPR_curve.png",
+      "sha256": "ecf53a38fb633930de67c0770b0d9bc2bdb321976cbb76fe1476019904c76468",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/BoxP_curve.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/BoxP_curve.png",
+      "sha256": "4d49c2ac38a7b728119e92e97379f55b0d5345ca8653cc7b02f792063d19dde1",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/BoxR_curve.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/BoxR_curve.png",
+      "sha256": "cd143bc4bf62726f6bc98920888e9b1bb00f8f60fcdac00fdf6633975fb3a25d",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/YOLO11n_Gun_Experiment_01_results.csv",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/YOLO11n_Gun_Experiment_01_results.csv",
+      "sha256": "ba35fd93d93a763ff1593ffeabbe323cc4368fcb49324b4ae8b179b2b86e66e9",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/args.yaml",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/args.yaml",
+      "sha256": "494b81de1c7e887de811d35248a26abe6a7b04e442b128392efce98fee78308a",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/confusion_matrix.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/confusion_matrix.png",
+      "sha256": "09bf934e99d981233e11b38e725d200365519c263c0f401b5dabf6bd86381392",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/confusion_matrix_normalized.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/confusion_matrix_normalized.png",
+      "sha256": "9d6084d7df2281cdae3efe0e1a53e1271992b75f98fac852afa719f4c7c8d27f",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/YOLO11n_Gun_Experiment_01/results.png",
+      "repository_path": "results/YOLO11n_Gun_Experiment_01/results.png",
+      "sha256": "59dbf768e6a75632ce3fab8b63b2dde079a3e17b3afdd2a9aa24b8b0e9da8c36",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/logs/faster_rcnn.log",
+      "repository_path": "results/logs/faster_rcnn.log",
+      "sha256": "b07f47482a65a44ad0ba600f8486fd60b9c0fc94d13e0d825c1a5d51a16085fb",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/logs/ssdlite.log",
+      "repository_path": "results/logs/ssdlite.log",
+      "sha256": "de160f83f7afb9254b877df881b6b0fd8a71313448a744c8a147a889249eb068",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "results/logs/yolo11n.log",
+      "repository_path": "results/logs/yolo11n.log.gz",
+      "sha256": "4f49c78ed874c1bf5e8f811904ddd4f4da33f14ed144643fb2961153ec75c1a4",
+      "status": "losslessly compressed; decoded bytes match source",
+      "source_sha256": "27c886af4e056598653043124538b1429c2f99326c1c602c6a584caeee1056f4"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/BoxF1_curve.png",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/BoxF1_curve.png",
+      "sha256": "524c2ed17ec92896469a617dd9e1e96e6ad0154a92578b3595bfbe93a626c550",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/BoxPR_curve.png",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/BoxPR_curve.png",
+      "sha256": "31505497a5d99c8f0180f2ddf84c1c9bc8178bf199c7fd1fe91f64121555d68f",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/BoxP_curve.png",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/BoxP_curve.png",
+      "sha256": "4196d4b10ec2688b631e59b1f2817f7a17adba1a6663ae64021680e3245eb41f",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/BoxR_curve.png",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/BoxR_curve.png",
+      "sha256": "f1819b8c26259ea74cc9b35ac0fbccf3d422bb1783cf6070dd6eb3664e2301ac",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/confusion_matrix.png",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/confusion_matrix.png",
+      "sha256": "4b8c0d2729b8d2a9b16ef4e61288beb60f10ec3f5e06b240d580169d241c22ba",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/confusion_matrix_normalized.png",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/confusion_matrix_normalized.png",
+      "sha256": "c3b3f0549d23ccb2959e925072b86bc0510bc7ab3c05adafcb08701928be7412",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "runs/detect/results/evaluation/yolo11n_eval/predictions.json",
+      "repository_path": "runs/detect/results/evaluation/yolo11n_eval/predictions.json.gz",
+      "sha256": "67dda09e4e3ac5baa8bf6a761376b3443cdb1254cab65ac95dd4c38e379404e2",
+      "status": "losslessly compressed; decoded bytes match source",
+      "source_sha256": "186a65d63f500a6320515aa4ada1f0af6873c3d6cd4748848dcccc44bf4f7784"
+    },
+    {
+      "source_relative_path": "scripts/eval_coco_test.py",
+      "repository_path": "scripts/eval_coco_test.py",
+      "sha256": "d678cf7beae6b4ab4e0b3e1da8dff7891b00b48b2608183849f3349bcbf0d454",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/eval_coco_validation.py",
+      "repository_path": "scripts/eval_coco_validation.py",
+      "sha256": "86c4b3a27c13635a197326eec711101f411202e27945b926361dbbe7aa883e4c",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/eval_map50_95.py",
+      "repository_path": "scripts/eval_map50_95.py",
+      "sha256": "027b142fd02cc269712e7cb0168067cddc02ba1ea40aa37198ae99da085c8ed3",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/eval_yolo11n.py",
+      "repository_path": "scripts/eval_yolo11n.py",
+      "sha256": "f4ea7b3c161aba33e3e43bad074ed99ffcb9129832eb288015025639839652c8",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/eval_yolo_coco_validation.py",
+      "repository_path": "scripts/eval_yolo_coco_validation.py",
+      "sha256": "6474b25e9378f1f2bc4903a773a39d3111428acd6e8bcb91fafc7658a710bbc3",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/gun_detection_demo_video.py",
+      "repository_path": "scripts/gun_detection_demo_video.py",
+      "sha256": "0df3f69f2c795aee75e97f3cb25cf1e9836914ea05f99f4dcb514aa0dba646a4",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/train_faster_rcnn_gun.py",
+      "repository_path": "scripts/train_faster_rcnn_gun.py",
+      "sha256": "c2c27290edbb73e953b7c68647e2c559f53705f6a67bfc2c0c71977a8eb9027a",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/train_ssdlite_gun.py",
+      "repository_path": "scripts/train_ssdlite_gun.py",
+      "sha256": "fee9dab03a43f133aa8d99014b15d82d1b26d03f33b1c067589bdf933c124258",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "scripts/train_yolo11n_gun.py",
+      "repository_path": "scripts/train_yolo11n_gun.py",
+      "sha256": "f03ec2e8b73d3ae383574dfbba2419a2bed4d9a7dc81f49a933d8f08d0f7cf0d",
+      "status": "unchanged copy"
+    },
+    {
+      "source_relative_path": "Gun_Detection_15K/data.yaml",
+      "repository_path": "data/metadata/Gun_Detection_15K/data.yaml",
+      "sha256": "d4fd6da45b3b703308f69ec9f18c8c36c758876d039d73f908b9b7dc10d41133",
+      "status": "unchanged metadata copy"
+    },
+    {
+      "source_relative_path": "Gun_Detection_15K/README.dataset.txt",
+      "repository_path": "data/metadata/Gun_Detection_15K/README.dataset.txt",
+      "sha256": "8be7321cbfb34de485158345b656160f0c9285e100c001a455ec044472878901",
+      "status": "unchanged metadata copy"
+    },
+    {
+      "source_relative_path": "Gun_Detection_15K/README.roboflow.txt",
+      "repository_path": "data/metadata/Gun_Detection_15K/README.roboflow.txt",
+      "sha256": "8caa4f94ddc09cb3c245112453af8f02ff8fbe9fa4f451664ed0be89af7882e8",
+      "status": "unchanged metadata copy"
+    },
+    {
+      "source_relative_path": "70k-Guns-5/data.yaml",
+      "repository_path": "data/metadata/70k-Guns-5/data.yaml",
+      "sha256": "aa4009946bd2fc6efd051117eca2801fe86d54d046e3ace6a9762252880ce918",
+      "status": "unchanged metadata copy"
+    },
+    {
+      "source_relative_path": "70k-Guns-5/README.dataset.txt",
+      "repository_path": "data/metadata/70k-Guns-5/README.dataset.txt",
+      "sha256": "8be7321cbfb34de485158345b656160f0c9285e100c001a455ec044472878901",
+      "status": "unchanged metadata copy"
+    },
+    {
+      "source_relative_path": "70k-Guns-5/README.roboflow.txt",
+      "repository_path": "data/metadata/70k-Guns-5/README.roboflow.txt",
+      "sha256": "8caa4f94ddc09cb3c245112453af8f02ff8fbe9fa4f451664ed0be89af7882e8",
+      "status": "unchanged metadata copy"
+    }
+  ],
+  "storage_note": "Six original evidence files are stored with lossless gzip compression in the browser upload package. Source hashes refer to their exact decompressed content; repository hashes refer to the stored bytes."
+}

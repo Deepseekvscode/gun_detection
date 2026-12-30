@@ -1,0 +1,38 @@
+Training images: 12250
+GPU: NVIDIA GeForce RTX 4060
+Parameters: 18930229
+Epoch 1/30 | Loss: 0.8038 | Time: 111.42s
+Epoch 2/30 | Loss: 0.8745 | Time: 109.81s
+Epoch 3/30 | Loss: 0.8668 | Time: 108.59s
+Epoch 4/30 | Loss: 0.8593 | Time: 107.38s
+Epoch 5/30 | Loss: 0.8315 | Time: 106.77s
+Epoch 6/30 | Loss: 0.8169 | Time: 104.94s
+Epoch 7/30 | Loss: 0.8162 | Time: 103.48s
+Epoch 8/30 | Loss: nan | Time: 103.05s
+Epoch 9/30 | Loss: 0.7531 | Time: 102.47s
+Epoch 10/30 | Loss: 0.7460 | Time: 102.49s
+Epoch 11/30 | Loss: nan | Time: 101.79s
+Epoch 12/30 | Loss: 0.7179 | Time: 101.97s
+Epoch 13/30 | Loss: nan | Time: 101.40s
+Epoch 14/30 | Loss: 0.7070 | Time: 101.49s
+Epoch 15/30 | Loss: 0.6907 | Time: 101.29s
+Epoch 16/30 | Loss: 0.6780 | Time: 100.91s
+Epoch 17/30 | Loss: 0.6727 | Time: 101.05s
+Epoch 18/30 | Loss: 0.6729 | Time: 100.62s
+Epoch 19/30 | Loss: 0.6593 | Time: 100.86s
+Epoch 20/30 | Loss: 0.6474 | Time: 100.76s
+Epoch 21/30 | Loss: 0.6444 | Time: 100.76s
+Epoch 22/30 | Loss: 0.6298 | Time: 100.57s
+Epoch 23/30 | Loss: nan | Time: 100.37s
+Epoch 24/30 | Loss: 0.6168 | Time: 100.49s
+Epoch 25/30 | Loss: 0.6117 | Time: 99.63s
+Epoch 26/30 | Loss: nan | Time: 100.09s
+Epoch 27/30 | Loss: 0.6005 | Time: 100.04s
+Epoch 28/30 | Loss: nan | Time: 99.98s
+Epoch 29/30 | Loss: 0.5865 | Time: 99.79s
+Epoch 30/30 | Loss: 0.5846 | Time: 99.78s
+
+Training completed.
+Total time: 3076.39 seconds
+Peak allocated GPU memory: 0.586 GiB
+Results: /home/mansoor/Downloads/Master thesis/gun_detection/results/FasterRCNN_Gun_Experiment_02

@@ -1,0 +1,9 @@
+{
+  "path": "/home/mansoor/Downloads/Master thesis/gun_detection/Gun_Detection_15K",
+  "train": "train/images",
+  "val": "valid/images",
+  "test": "test/images",
+  "names": {
+    "0": "gun"
+  }
+}

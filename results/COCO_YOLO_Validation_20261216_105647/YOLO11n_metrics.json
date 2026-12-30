@@ -1,0 +1,8 @@
+{
+    "model": "YOLO11n",
+    "validation_images": 2250,
+    "ground_truth_objects": 2092,
+    "predictions": 32771,
+    "AP50": 0.8978917923646923,
+    "AP50_95": 0.5532692901643209
+}

@@ -1,0 +1,8 @@
+{
+    "model": "FasterRCNN",
+    "validation_images": 2250,
+    "ground_truth_objects": 2092,
+    "predictions": 2494,
+    "AP50": 0.8487354494208491,
+    "AP50_95": 0.4792760623425229
+}

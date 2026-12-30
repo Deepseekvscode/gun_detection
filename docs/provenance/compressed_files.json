@@ -1,0 +1,60 @@
+{
+  "format": "gzip",
+  "purpose": "Smaller GitHub browser upload; original content is preserved without changes",
+  "files": [
+    {
+      "original_path": "results/COCO_Standard_Test_20261216_110516/SSDLite320_predictions.json",
+      "compressed_path": "results/COCO_Standard_Test_20261216_110516/SSDLite320_predictions.json.gz",
+      "original_bytes": 5849362,
+      "compressed_bytes": 1375225,
+      "original_sha256": "85b219adf6066b81d31fa00ffd2d8aa1e1955818779471e853c64d9339647b9e",
+      "compressed_sha256": "29e3737414af1a1736a8912606fa73071c7a6adee9319a07e202a447678e4763",
+      "decompression_verified": true
+    },
+    {
+      "original_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_native/predictions.json",
+      "compressed_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_native/predictions.json.gz",
+      "original_bytes": 1339060,
+      "compressed_bytes": 190992,
+      "original_sha256": "3799e4baeccbc8ff11bafad3452318ed26578af73b52b753da7c5b0cdcbc0b74",
+      "compressed_sha256": "807259ab1bc68cebd490e3bb8026425f80b5896ffaa6da6c14d563e6e47cbdde",
+      "decompression_verified": true
+    },
+    {
+      "original_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_predictions.json",
+      "compressed_path": "results/COCO_Standard_Test_20261216_110516/YOLO11n_predictions.json.gz",
+      "original_bytes": 1201592,
+      "compressed_bytes": 166234,
+      "original_sha256": "57b677570372c290f7214255ee68b12c92108d086f71d153b4ccbd4657cc17ea",
+      "compressed_sha256": "1ee50592972f6c1f2be6dbf62e5c94be4793eb105b8fade6aac07e28bcba19af",
+      "decompression_verified": true
+    },
+    {
+      "original_path": "results/COCO_Validation_20261216_105139/SSDLite320_predictions.json",
+      "compressed_path": "results/COCO_Validation_20261216_105139/SSDLite320_predictions.json.gz",
+      "original_bytes": 20137560,
+      "compressed_bytes": 5470166,
+      "original_sha256": "cf02b467cdaf2959e3bbc4389054c28f8724c591853d1d0af1db15735c79f178",
+      "compressed_sha256": "f3dda966a929162fa3e5295477885c8ec1ace2355b479fbbc3bb1097fc5e73e3",
+      "decompression_verified": true
+    },
+    {
+      "original_path": "results/logs/yolo11n.log",
+      "compressed_path": "results/logs/yolo11n.log.gz",
+      "original_bytes": 1760921,
+      "compressed_bytes": 188916,
+      "original_sha256": "27c886af4e056598653043124538b1429c2f99326c1c602c6a584caeee1056f4",
+      "compressed_sha256": "4f49c78ed874c1bf5e8f811904ddd4f4da33f14ed144643fb2961153ec75c1a4",
+      "decompression_verified": true
+    },
+    {
+      "original_path": "runs/detect/results/evaluation/yolo11n_eval/predictions.json",
+      "compressed_path": "runs/detect/results/evaluation/yolo11n_eval/predictions.json.gz",
+      "original_bytes": 8450779,
+      "compressed_bytes": 833841,
+      "original_sha256": "186a65d63f500a6320515aa4ada1f0af6873c3d6cd4748848dcccc44bf4f7784",
+      "compressed_sha256": "67dda09e4e3ac5baa8bf6a761376b3443cdb1254cab65ac95dd4c38e379404e2",
+      "decompression_verified": true
+    }
+  ]
+}

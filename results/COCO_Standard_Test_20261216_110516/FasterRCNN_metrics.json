@@ -1,0 +1,20 @@
+{
+  "model": "FasterRCNN",
+  "images": 498,
+  "labeled_objects": 434,
+  "background_images": 89,
+  "predictions": 526,
+  "TP": 374,
+  "FP": 57,
+  "FN": 60,
+  "precision": 0.8677494199535963,
+  "recall": 0.8617511520737328,
+  "F1": 0.8647398843930636,
+  "AP50": 0.859677785253844,
+  "AP50_95": 0.4842040743459934,
+  "confidence_threshold": 0.5,
+  "matching_iou": 0.5,
+  "max_detections_per_image": 100,
+  "checkpoint": "/home/mansoor/Downloads/Master thesis/gun_detection/results/FasterRCNN_Gun_Experiment_02/last.pth",
+  "checkpoint_sha256": "d06f6122bed6f175c079fb10346a3e3c9702e23d5c3490e997574c0c827970c4"
+}

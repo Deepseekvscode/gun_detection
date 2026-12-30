@@ -1,0 +1,12 @@
+names:
+- gun
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: 70k-guns
+  url: https://universe.roboflow.com/phillip-lavrador/70k-guns/dataset/5
+  version: 5
+  workspace: phillip-lavrador
+test: ../test/images
+train: ../train/images
+val: ../valid/images

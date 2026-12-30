@@ -1,0 +1,11 @@
+# Runtime dependency list, not a recovered lockfile.
+# Use the original working environment when possible; see docs/setup.md.
+-r requirements-evaluation.txt
+torch
+torchvision
+ultralytics
+Pillow
+PyYAML
+gradio
+opencv-python
+matplotlib

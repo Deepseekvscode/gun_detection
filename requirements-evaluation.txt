@@ -1,0 +1,4 @@
+# Small CPU-only environment for checking the included final predictions.
+# These versions were used for the packaging verification, not original training.
+numpy
+pycocotools==2.0.11

@@ -1,0 +1,8 @@
+{
+    "model": "SSDLite320",
+    "validation_images": 2250,
+    "ground_truth_objects": 2092,
+    "predictions": 129906,
+    "AP50": 0.7874604213936582,
+    "AP50_95": 0.4173474990741613
+}

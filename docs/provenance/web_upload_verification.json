@@ -1,0 +1,68 @@
+{
+  "source_run": "COCO_Standard_Test_20261216_110516",
+  "method": "Offline COCO rescoring of saved predictions",
+  "pycocotools_version": "2.0.11",
+  "numpy_version": "2.3.5",
+  "fresh_inference_performed": false,
+  "checkpoint_bytes_verified": false,
+  "all_metrics_match": true,
+  "results": [
+    {
+      "model": "YOLO11n",
+      "matches_recorded_metrics": true,
+      "recomputed": {
+        "images": 498,
+        "labeled_objects": 434,
+        "background_images": 89,
+        "predictions": 7996,
+        "TP": 324,
+        "FP": 24,
+        "FN": 110,
+        "precision": 0.9310344827586207,
+        "recall": 0.7465437788018433,
+        "F1": 0.8286445012787723,
+        "AP50": 0.8866927247524959,
+        "AP50_95": 0.5478173092635416
+      },
+      "mismatches": {}
+    },
+    {
+      "model": "FasterRCNN",
+      "matches_recorded_metrics": true,
+      "recomputed": {
+        "images": 498,
+        "labeled_objects": 434,
+        "background_images": 89,
+        "predictions": 526,
+        "TP": 374,
+        "FP": 57,
+        "FN": 60,
+        "precision": 0.8677494199535963,
+        "recall": 0.8617511520737328,
+        "F1": 0.8647398843930636,
+        "AP50": 0.859677785253844,
+        "AP50_95": 0.4842040743459934
+      },
+      "mismatches": {}
+    },
+    {
+      "model": "SSDLite320",
+      "matches_recorded_metrics": true,
+      "recomputed": {
+        "images": 498,
+        "labeled_objects": 434,
+        "background_images": 89,
+        "predictions": 28259,
+        "TP": 315,
+        "FP": 83,
+        "FN": 119,
+        "precision": 0.7914572864321608,
+        "recall": 0.7258064516129032,
+        "F1": 0.7572115384615385,
+        "AP50": 0.8070989388005283,
+        "AP50_95": 0.42797163655667275
+      },
+      "mismatches": {}
+    }
+  ]
+}

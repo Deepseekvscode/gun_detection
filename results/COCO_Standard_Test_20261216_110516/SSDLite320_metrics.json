@@ -1,0 +1,20 @@
+{
+  "model": "SSDLite320",
+  "images": 498,
+  "labeled_objects": 434,
+  "background_images": 89,
+  "predictions": 28259,
+  "TP": 315,
+  "FP": 83,
+  "FN": 119,
+  "precision": 0.7914572864321608,
+  "recall": 0.7258064516129032,
+  "F1": 0.7572115384615385,
+  "AP50": 0.8070989388005283,
+  "AP50_95": 0.42797163655667275,
+  "confidence_threshold": 0.5,
+  "matching_iou": 0.5,
+  "max_detections_per_image": 100,
+  "checkpoint": "/home/mansoor/Downloads/Master thesis/gun_detection/results/SSDLite_Gun_Experiment_03/last.pth",
+  "checkpoint_sha256": "3a44cd7b0352825c9178a86f33e57976a7e9c9ef9dbf4c2945f8c05bd5490370"
+}
